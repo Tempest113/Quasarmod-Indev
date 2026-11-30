@@ -1,0 +1,18 @@
+# scripted variables are not passed into inlines, so they must be redefined here
+@production_mult = 0.5
+@upkeep_mult = 0.25
+
+@basic_upkeep = 0.5
+@research_upkeep = 0.225
+@rare_upkeep = 0.15
+
+inline_script = {
+    script = buildings/quasarmod_uplink_no_pot_only_planet
+    PLANET_MODIFIER = "
+        planet_metallurgists_produces_mult = @production_mult
+        planet_metallurgists_upkeep_mult = @upkeep_mult
+
+        planet_metallurgists_energy_upkeep_add = @basic_upkeep
+        planet_metallurgists_engineering_research_upkeep_add = @research_upkeep
+    "
+}

@@ -1,0 +1,27 @@
+######################################################
+# normal empires
+
+inline_script = {
+    script = buildings/quasarmod_uplink
+    OWNER_POTENTIAL = "
+        is_gestalt = no
+    "
+    COUNTRY_MODIFIER = "
+    "
+    PLANET_MODIFIER = "
+        job_giga_virtual_training_coordinator_add = 400
+    "
+}
+
+# gestalt
+inline_script = {
+    script = buildings/quasarmod_uplink
+    OWNER_POTENTIAL = "
+        is_gestalt = yes
+    "
+    COUNTRY_MODIFIER = "
+    "
+    PLANET_MODIFIER = "
+        job_giga_virtual_training_coordination_drone_add = 400
+    "
+}

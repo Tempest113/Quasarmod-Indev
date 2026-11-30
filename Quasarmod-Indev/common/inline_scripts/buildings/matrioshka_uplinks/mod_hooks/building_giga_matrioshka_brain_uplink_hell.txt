@@ -1,0 +1,6 @@
+inline_script = {
+    script = buildings/quasarmod_uplink_no_pot_only_planet
+    PLANET_MODIFIER = "
+        job_giga_virtual_hell_inmate_add = 2000
+    "
+}

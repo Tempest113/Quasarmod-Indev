@@ -1,0 +1,13 @@
+inline_script = {
+    script = planet/virtual/giga_diplomat_job_swap
+    jobs = 800
+    condition = "
+        exists = owner
+        owner = {
+            owns_core_mbrain_finished = yes
+        }
+        planet = {
+            has_modifier = quasarmod_connected_to_core_mbrain_mod
+        }
+    "
+}

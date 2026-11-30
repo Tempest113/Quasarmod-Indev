@@ -1,0 +1,9 @@
+inline_script = {
+    script = buildings/quasarmod_uplink_no_pot_only_planet
+    PLANET_MODIFIER = "
+        planet_jobs_energy_upkeep_mult = -0.005
+        planet_pops_energy_upkeep_mult = -0.005
+
+        mult = value:giga_count_jobs|JOB|livestock|JOB2|livestock_lithoid|JOB3|livestock_infernal|
+    "
+}
