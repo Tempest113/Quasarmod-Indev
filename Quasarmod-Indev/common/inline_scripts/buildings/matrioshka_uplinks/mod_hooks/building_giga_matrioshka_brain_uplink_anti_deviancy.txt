@@ -1,0 +1,8 @@
+inline_script = {
+    script = buildings/quasarmod_uplink_no_pot_only_planet
+    PLANET_MODIFIER = "
+        enforcer_jobs_bonus_workforce_mult = 0.5
+        planet_jobs_produces_mult = 0.1
+        job_patrol_drone_add = 800
+    "
+}

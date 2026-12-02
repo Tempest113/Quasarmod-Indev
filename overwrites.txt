@@ -1,7 +1,7 @@
 This file lists all the overwrites in hyperquasaric megaconstruction, and their purposes:
 
-common/buildings/
-    all the mbrain uplinks
+common/inline_scripts/buildings/matrioshka_uplinks/mod_hooks/
+    one file per mbrain uplink
         modified to add core_mbrain boost
 common/scripted_effects/
     disable_menu_mega

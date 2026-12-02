@@ -1,0 +1,46 @@
+# scripted variables are not passed into inlines, so they must be redefined here
+@production_mult = 0.5
+@upkeep_mult = 0.25
+
+@basic_upkeep = 0.5
+@research_upkeep = 0.225
+@rare_upkeep = 0.15
+
+inline_script = {
+    script = buildings/quasarmod_uplink_robot
+    ALWAYS_MODIFIER = "
+        robotic_worker_pop_bonus_workforce_mult = 0.1
+        robotic_specialist_pop_bonus_workforce_mult = 0.05
+        pop_category_workers_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+        pop_category_specialists_robotic_energy_upkeep_add = @basic_upkeep
+        pop_robot_worker_happiness = -0.2
+        pop_robot_specialist_happiness = -0.1
+    "
+    SLAVERY_AI_MODIFIER = "
+        robotic_slave_pop_bonus_workforce_mult = 0.2
+        pop_category_slave_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+        pop_robot_slave_happiness = -0.1
+    "
+    SERVITUDE_AI_MODIFIER = "
+        robotic_worker_pop_bonus_workforce_mult = 0.1
+        robotic_specialist_pop_bonus_workforce_mult = 0.05
+
+        pop_category_workers_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+        pop_category_specialists_robotic_energy_upkeep_add = @basic_upkeep
+
+        pop_robot_worker_happiness = -0.2
+        pop_robot_specialist_happiness = -0.1
+    "
+    OUTLAWED_AI_MODIFIER = "
+        robotic_worker_pop_bonus_workforce_mult = 0.2
+        robotic_specialist_pop_bonus_workforce_mult = 0.1
+        pop_category_workers_robotic_energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+        pop_category_specialists_robotic_energy_upkeep_add = @basic_upkeep
+        pop_robot_worker_happiness = -0.4
+        pop_robot_specialist_happiness = -0.3
+    "
+    GESTALT_MODIFIER = "
+        robotic_worker_pop_bonus_workforce_mult = 0.2
+        pop_category_workers_robotic_energy_upkeep_add = @basic_upkeep
+    "
+}

@@ -1,0 +1,8 @@
+inline_script = {
+    script = buildings/quasarmod_uplink_no_pot_only_planet
+    PLANET_MODIFIER = "
+        job_bio_trophy_add = 5000
+        pop_bio_trophy_bonus_workforce_mult = 0.25
+        planet_bio_trophies_energy_upkeep_add = 3
+    "
+}

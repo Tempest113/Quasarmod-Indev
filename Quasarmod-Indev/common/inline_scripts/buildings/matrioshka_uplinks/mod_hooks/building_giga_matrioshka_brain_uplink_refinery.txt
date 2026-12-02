@@ -1,0 +1,50 @@
+# scripted variables are not passed into inlines, so they must be redefined here
+@production_mult = 0.5
+@upkeep_mult = 0.25
+
+@basic_upkeep = 0.5
+@research_upkeep = 0.225
+@rare_upkeep = 0.15
+
+inline_script = {
+    script = buildings/quasarmod_uplink_no_pot_only_planet
+    PLANET_MODIFIER = "
+        planet_chemists_produces_mult = @production_mult
+        planet_chemists_upkeep_mult = @upkeep_mult
+
+        planet_refiners_produces_mult = @production_mult
+        planet_refiners_upkeep_mult = @upkeep_mult
+
+        planet_translucers_produces_mult = @production_mult
+        planet_translucers_upkeep_mult = @upkeep_mult
+
+        planet_chemists_energy_upkeep_add = @basic_upkeep
+        planet_chemists_physics_research_upkeep_add = @research_upkeep
+
+        planet_refiners_energy_upkeep_add = @basic_upkeep
+        planet_refiners_society_research_upkeep_add = @research_upkeep
+
+        planet_translucers_energy_upkeep_add = @basic_upkeep
+        planet_translucers_engineering_research_upkeep_add = @research_upkeep
+    "
+}
+# oh god not the math
+# these inlines are duplicates of ttfts original mbrain stuff, but with the doubling potential built in
+inline_script = {
+    script = buildings/matrioshka_uplinks/building_giga_matrioshka_brain_uplink_refinery_boost_with_pot
+    category = planet_metallurgists
+
+    produces_mult = @production_mult
+    upkeep_mult = @[ upkeep_mult * 0.5 ]
+    energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+    research_upkeep_add = @[ research_upkeep * 0.5 ]
+}
+inline_script = {
+    script = buildings/matrioshka_uplinks/building_giga_matrioshka_brain_uplink_refinery_boost_with_pot
+    category = planet_artisans
+
+    produces_mult = @production_mult
+    upkeep_mult = @[ upkeep_mult * 0.5 ]
+    energy_upkeep_add = @[ basic_upkeep * 0.5 ]
+    research_upkeep_add = @[ research_upkeep * 0.5 ]
+}

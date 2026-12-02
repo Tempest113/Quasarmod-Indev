@@ -1,0 +1,7 @@
+inline_script = {
+    script = buildings/quasarmod_uplink_no_pot_only_planet
+    PLANET_MODIFIER = "
+        giga_virtual_colony_efficiency = 0.3
+        planet_pops_energy_upkeep_mult = 0.5
+    "
+}
