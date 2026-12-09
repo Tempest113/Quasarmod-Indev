@@ -51,6 +51,20 @@ teraforge_overseer_alloys = {
     triggered_planet_modifier = {
         pop_foundry_bonus_workforce_mult = 0.1
     }
+
+    weight = {
+        weight = @ruler_job_weight
+        modifier = {
+            factor = 0.1
+            has_citizenship_rights = no
+            NOT = { has_trait = trait_mechanical }
+        }
+        modifier = {
+            factor = 2
+            is_enslaved = yes
+            can_take_servant_job = no
+        }
+    }
 }
 
 teraforge_overseer_consumer_goods = {
@@ -63,7 +77,7 @@ teraforge_overseer_consumer_goods = {
         }
     }
 
-    tags = { alloys }
+    tags = { consumer_goods }
 
     possible_pre_triggers = {
         has_owner = yes
@@ -87,6 +101,20 @@ teraforge_overseer_consumer_goods = {
 
     triggered_planet_modifier = {
         pop_artisan_bonus_workforce_mult = 0.1
+    }
+
+    weight = {
+        weight = @ruler_job_weight
+        modifier = {
+            factor = 0.1
+            has_citizenship_rights = no
+            NOT = { has_trait = trait_mechanical }
+        }
+        modifier = {
+            factor = 2
+            is_enslaved = yes
+            can_take_servant_job = no
+        }
     }
 }
 
@@ -113,7 +141,7 @@ teraforge_overseer_alloys_gestalt = {
         }
     }
 
-    tags = { consumer_goods }
+    tags = { alloys }
 
     possible_pre_triggers = {
         has_owner = yes
@@ -133,6 +161,11 @@ teraforge_overseer_alloys_gestalt = {
     triggered_planet_modifier = {
         pop_fabricator_bonus_workforce_mult = 0.02
     }
+
+    weight = {
+        weight = @synapse_drone_job_weight
+        mult = value:scripted_job_weight_shroud_forged_mult
+    }
 }
 
 teraforge_overseer_consumer_goods_gestalt = {
@@ -145,7 +178,7 @@ teraforge_overseer_consumer_goods_gestalt = {
         }
     }
 
-    tags = { alloys }
+    tags = { consumer_goods }
 
     possible_pre_triggers = {
         has_owner = yes
@@ -164,5 +197,10 @@ teraforge_overseer_consumer_goods_gestalt = {
 
     triggered_planet_modifier = {
         pop_artisan_drone_bonus_workforce_mult = 0.02
+    }
+
+    weight = {
+        weight = @synapse_drone_job_weight #
+        mult = value:scripted_job_weight_shroud_forged_mult
     }
 }
