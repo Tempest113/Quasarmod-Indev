@@ -1,0 +1,30 @@
+objectTypes = {
+	pdxmesh = {
+		name = "quasarmod_mbrain_stage_1_mesh"
+		file = "gfx/models/ships/megastructures/gargantuan_matrioshka_brain/quasarmod_mbrain_stage_1.mesh"
+		animation = { id = "idle" type = "quasarmod_mbrain_rotor_cw_animation" }
+		cull_distance = 99999999.0f
+	}
+	pdxmesh = {
+		name = "quasarmod_mbrain_stage_2_mesh"
+		file = "gfx/models/ships/megastructures/gargantuan_matrioshka_brain/quasarmod_mbrain_stage_2.mesh"
+		animation = { id = "idle" type = "quasarmod_mbrain_rotor_cw_animation" }
+		cull_distance = 99999999.0f
+	}
+	pdxmesh = {
+		name = "quasarmod_mbrain_stage_3_mesh"
+		file = "gfx/models/ships/megastructures/gargantuan_matrioshka_brain/quasarmod_mbrain_stage_3.mesh"
+		cull_distance = 99999999.0f
+	}
+	pdxmesh = {
+		name = "quasarmod_mbrain_stage_4_mesh"
+		file = "gfx/models/ships/megastructures/gargantuan_matrioshka_brain/quasarmod_mbrain_stage_4.mesh"
+		animation = { id = "idle" type = "quasarmod_mbrain_rotor_ccw_animation" }
+		cull_distance = 99999999.0f
+	}
+	pdxmesh = {
+		name = "quasarmod_mbrain_stage_5_mesh"
+		file = "gfx/models/ships/megastructures/gargantuan_matrioshka_brain/quasarmod_mbrain_stage_5.mesh"
+		cull_distance = 99999999.0f
+	}
+}
